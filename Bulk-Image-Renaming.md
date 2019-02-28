@@ -1,5 +1,7 @@
 # Bulk Image Renaming
 
+[[img/humbug-bulk-image-renaming.png]]
+
 Often when taking images of material, a barcode will be placed in the image to make association with the photographed material easier.
 
 Humbug is able to extract that barcode from the image and automatically rename the image file based on the content of the barcode. This may be useful if you are digitizing old documents or plant specimen.
